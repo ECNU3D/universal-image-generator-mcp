@@ -7,6 +7,10 @@ This project is a fork and rewrite of the original: https://github.com/qhdrl12/m
 
 Multi-provider AI image generation server for MCP clients. Generate high-quality images using Google (Imagen & Gemini), ZHIPU AI CogView-4, or Alibaba Bailian through any MCP-compatible application.
 
+<a href="https://glama.ai/mcp/servers/@ECNU3D/universal-image-generator-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ECNU3D/universal-image-generator-mcp/badge" alt="Universal Image Generator Server MCP server" />
+</a>
+
 ## Features
 
 - **Multi-Provider Support**: Choose between Google (Imagen/Gemini), ZhipuAI, or Bailian
